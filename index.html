@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Missing People Finder</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- DONATION POPUP -->
+
+<div class="popup-overlay" id="donationPopup">
+
+<div class="popup-box">
+
+<button class="close-btn" onclick="closePopup()">
+<i class="fa-solid fa-xmark"></i>
+</button>
+
+<div class="donation-icon">
+<i class="fa-regular fa-heart"></i>
+</div>
+
+<h2 id="donationTitle">Support Our Mission</h2>
+
+<p id="donationText">
+Your donation helps us find missing people and reunite families.
+</p>
+
+<h4>Choose Payment Method</h4>
+
+<div class="payment-grid">
+
+<div class="payment-card">
+<img src="https://cdn-icons-png.flaticon.com/512/2489/2489756.png">
+<span>JazzCash</span>
+</div>
+
+<div class="payment-card">
+<img src="https://cdn-icons-png.flaticon.com/512/5968/5968299.png">
+<span>EasyPaisa</span>
+</div>
+
+<div class="payment-card">
+<img src="https://cdn-icons-png.flaticon.com/512/179/179457.png">
+<span>Bank</span>
+</div>
+
+<div class="payment-card">
+<img src="https://cdn-icons-png.flaticon.com/512/174/174861.png">
+<span>PayPal</span>
+</div>
+
+</div>
+
+<button class="donate-btn">
+Donate Now
+</button>
+
+</div>
+</div>
+
+<!-- NAVBAR -->
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+<i class="fa-solid fa-heart-circle-check"></i>
+<span>Missing People Finder</span>
+</div>
+
+<ul class="nav-links" id="navLinks">
+
+<li><a href="index.html" class="active">Home</a></li>
+
+<li><a href="report.html">
+Report Missing
+</a></li>
+
+<li><a href="about.html">
+About Us
+</a></li>
+
+<li><a href="contact.html">
+Contact Us
+</a></li>
+
+</ul>
+
+<div class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+<i class="fa-solid fa-bars"></i>
+</div>
+
+<div class="nav-actions">
+
+<button id="themeToggle">
+<i class="fa-solid fa-moon"></i>
+</button>
+
+<select id="languageSwitcher">
+<option value="en">EN</option>
+<option value="ur">اردو</option>
+</select>
+
+</div>
+
+</nav>
+
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1
+data-en="Help Us Reunite Families"
+data-ur="خاندانوں کو دوبارہ ملانے میں ہماری مدد کریں">
+
+Help Us Reunite Families
+
+</h1>
+
+<p
+data-en="Report missing people and help bring them home safely."
+data-ur="گمشدہ افراد کی رپورٹ کریں اور انہیں گھر واپس لانے میں مدد کریں۔">
+
+Report missing people and help bring them home safely.
+
+</p>
+
+<a href="report.html" class="start-btn"
+data-en="Get Started"
+data-ur="شروع کریں">
+
+Get Started
+
+</a>
+
+</div>
+
+<div class="hero-image">
+    <img src="images/hero-ai.png" alt="Missing People Finder">
+</div>
+
+</section>
+
+<!-- STATS -->
+
+<section class="stats">
+
+<div class="stat-card">
+<h2>2456+</h2>
+<p>Missing Reports</p>
+</div>
+
+<div class="stat-card">
+<h2>1987+</h2>
+<p>People Found</p>
+</div>
+
+<div class="stat-card">
+<h2>150+</h2>
+<p>Volunteers</p>
+</div>
+
+<div class="stat-card">
+<h2>24/7</h2>
+<p>Support</p>
+</div>
+
+</section>
+
+<!-- HOW IT WORKS -->
+
+<section class="how-it-works">
+
+<h2>How It Works</h2>
+
+<div class="steps">
+
+<div class="step">
+<i class="fa-solid fa-file"></i>
+<h3>Report</h3>
+<p>Submit missing person details.</p>
+</div>
+
+<div class="step">
+<i class="fa-solid fa-magnifying-glass"></i>
+<h3>Review</h3>
+<p>Our team verifies information.</p>
+</div>
+
+<div class="step">
+<i class="fa-solid fa-share-nodes"></i>
+<h3>Share</h3>
+<p>Information spreads to network.</p>
+</div>
+
+<div class="step">
+<i class="fa-solid fa-house"></i>
+<h3>Reunite</h3>
+<p>Help bring them back home.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-container">
+
+<div>
+<h3>Missing People Finder</h3>
+<p>Hope. Help. Reunite.</p>
+</div>
+
+<div>
+<h4>Quick Links</h4>
+<a href="index.html">Home</a>
+<a href="report.html">Report Missing</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact Us</a>
+</div>
+
+<div>
+<h4>Contact</h4>
+<p>rajazohaib668@gmail.com</p>
+<p>Pakistan</p>
+</div>
+
+</div>
+
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/language.js"></script>
+<script src="js/theme.js"></script>
+
+</body>
+</html>

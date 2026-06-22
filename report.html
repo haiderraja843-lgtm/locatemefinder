@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Report Missing Person</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+<i class="fa-solid fa-heart-circle-check"></i>
+<span>Missing People Finder</span>
+</div>
+
+<ul class="nav-links" id="navLinks">
+
+<li>
+<a href="index.html"
+data-en="Home"
+data-ur="ہوم">
+Home
+</a>
+</li>
+
+<li>
+<a href="report.html"
+data-en="Report Missing"
+data-ur="گمشدہ رپورٹ">
+Report Missing
+</a>
+</li>
+
+<li>
+<a href="about.html"
+data-en="About Us"
+data-ur="ہمارے بارے میں">
+About Us
+</a>
+</li>
+
+<li>
+<a href="contact.html"
+data-en="Contact Us"
+data-ur="رابطہ کریں">
+Contact Us
+</a>
+</li>
+
+</ul>
+
+<div class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+<i class="fa-solid fa-bars"></i>
+</div>
+
+<div class="nav-actions">
+
+<button id="themeToggle">
+<i class="fa-solid fa-moon"></i>
+</button>
+
+<select id="languageSwitcher">
+<option value="en">EN</option>
+<option value="ur">اردو</option>
+</select>
+
+</div>
+
+</nav>
+
+</header>
+
+<!-- PAGE BANNER -->
+
+<section class="page-banner">
+
+<h1
+data-en="Report Missing Person"
+data-ur="گمشدہ فرد کی رپورٹ">
+
+Report Missing Person
+
+</h1>
+
+<p
+data-en="Fill out the complete form below to help us locate a missing person."
+data-ur="گمشدہ فرد کی تلاش میں مدد کے لیے مکمل فارم پُر کریں۔">
+
+Fill out the complete form below to help us locate a missing person.
+
+</p>
+
+</section>
+
+<!-- FORM SECTION -->
+
+<section class="form-section">
+
+<div class="form-container">
+
+<form id="reportForm">
+
+<div class="form-grid">
+
+<!-- FULL NAME -->
+
+<div class="form-group">
+
+<label
+data-en="Full Name"
+data-ur="پورا نام">
+
+Full Name
+
+</label>
+
+<input
+type="text"
+
+data-placeholder-en="Enter full name"
+
+data-placeholder-ur="پورا نام درج کریں"
+
+placeholder="Enter full name"
+
+required>
+
+</div>
+
+<!-- AGE -->
+
+<div class="form-group">
+
+<label
+data-en="Age"
+data-ur="عمر">
+
+Age
+
+</label>
+
+<input
+type="number"
+
+data-placeholder-en="Enter age"
+
+data-placeholder-ur="عمر درج کریں"
+
+placeholder="Enter age"
+
+required>
+
+</div>
+
+<!-- GENDER -->
+
+<div class="form-group">
+
+<label
+data-en="Gender"
+data-ur="جنس">
+
+Gender
+
+</label>
+
+<select required>
+
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+
+</select>
+
+</div>
+
+<!-- CNIC -->
+
+<div class="form-group">
+
+<label
+data-en="CNIC Number"
+data-ur="شناختی کارڈ نمبر">
+
+CNIC Number
+
+</label>
+
+<input
+type="text"
+
+placeholder="35202-1234567-1"
+
+required>
+
+</div>
+
+<!-- MISSING DATE -->
+
+<div class="form-group">
+
+<label
+data-en="Missing Date"
+data-ur="گمشدگی کی تاریخ">
+
+Missing Date
+
+</label>
+
+<input type="date" required>
+
+</div>
+
+<!-- LAST SEEN -->
+
+<div class="form-group">
+
+<label
+data-en="Last Seen Location"
+data-ur="آخری بار کہاں دیکھا گیا">
+
+Last Seen Location
+
+</label>
+
+<input
+type="text"
+
+data-placeholder-en="City, Area, Address"
+
+data-placeholder-ur="شہر، علاقہ، پتہ"
+
+placeholder="City, Area, Address"
+
+required>
+
+</div>
+
+<!-- HEIGHT -->
+
+<div class="form-group">
+
+<label
+data-en="Height"
+data-ur="قد">
+
+Height
+
+</label>
+
+<input
+type="text"
+
+placeholder="5.8 ft">
+
+</div>
+
+<!-- WEIGHT -->
+
+<div class="form-group">
+
+<label
+data-en="Weight"
+data-ur="وزن">
+
+Weight
+
+</label>
+
+<input
+type="text"
+
+placeholder="65 kg">
+
+</div>
+
+<!-- CONTACT -->
+
+<div class="form-group">
+
+<label
+data-en="Contact Number"
+data-ur="رابطہ نمبر">
+
+Contact Number
+
+</label>
+
+<input
+type="tel"
+
+placeholder="+92 300 0000000"
+
+required>
+
+</div>
+
+<!-- EMAIL -->
+
+<div class="form-group">
+
+<label
+data-en="Email Address"
+data-ur="ای میل ایڈریس">
+
+Email Address
+
+</label>
+
+<input
+type="email"
+
+placeholder="example@gmail.com">
+
+</div>
+
+<!-- PHOTO -->
+
+<div class="form-group full-width">
+
+<label
+data-en="Upload Photo"
+data-ur="تصویر اپ لوڈ کریں">
+
+Upload Photo
+
+</label>
+
+<input
+type="file"
+accept="image/*">
+
+</div>
+
+<!-- DESCRIPTION -->
+
+<div class="form-group full-width">
+
+<label
+data-en="Description"
+data-ur="تفصیلات">
+
+Description
+
+</label>
+
+<textarea
+
+data-placeholder-en="Enter complete details about the missing person..."
+
+data-placeholder-ur="گمشدہ فرد کی مکمل تفصیلات درج کریں..."
+
+placeholder="Enter complete details about the missing person..."
+
+required>
+
+</textarea>
+
+</div>
+
+</div>
+
+<button
+type="submit"
+class="submit-btn"
+
+data-en="Submit Report"
+data-ur="رپورٹ جمع کروائیں">
+
+Submit Report
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-container">
+
+<div>
+
+<h3>Missing People Finder</h3>
+
+<p>Hope. Help. Reunite.</p>
+
+</div>
+
+<div>
+
+<h4>Quick Links</h4>
+
+<a href="index.html">Home</a>
+<a href="report.html">Report Missing</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact Us</a>
+
+</div>
+
+<div>
+
+<h4>Contact</h4>
+
+<p>locateme912@gmail.com</p>
+
+<p>Pakistan</p>
+
+</div>
+
+</div>
+
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/language.js"></script>
+<script src="js/theme.js"></script>
+
+</body>
+</html>
